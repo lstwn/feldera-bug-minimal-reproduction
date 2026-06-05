@@ -1,0 +1,1416 @@
+Starting 100 test runs...
+---------------------------------
+Run 1 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 1: SUCCESS
+---------------------------------
+Run 2 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 2: FAILED
+---------------------------------
+Run 3 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 3: FAILED
+---------------------------------
+Run 4 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 4: FAILED
+---------------------------------
+Run 5 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 5: FAILED
+---------------------------------
+Run 6 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 6: SUCCESS
+---------------------------------
+Run 7 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 7: FAILED
+---------------------------------
+Run 8 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 8: SUCCESS
+---------------------------------
+Run 9 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 9: FAILED
+---------------------------------
+Run 10 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 10: FAILED
+---------------------------------
+Run 11 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 11: SUCCESS
+---------------------------------
+Run 12 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 12: FAILED
+---------------------------------
+Run 13 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 13: SUCCESS
+---------------------------------
+Run 14 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 14: FAILED
+---------------------------------
+Run 15 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 15: FAILED
+---------------------------------
+Run 16 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 16: FAILED
+---------------------------------
+Run 17 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 17: SUCCESS
+---------------------------------
+Run 18 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 18: FAILED
+---------------------------------
+Run 19 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 19: FAILED
+---------------------------------
+Run 20 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 20: FAILED
+---------------------------------
+Run 21 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 21: SUCCESS
+---------------------------------
+Run 22 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 22: FAILED
+---------------------------------
+Run 23 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 23: SUCCESS
+---------------------------------
+Run 24 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 24: FAILED
+---------------------------------
+Run 25 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 25: SUCCESS
+---------------------------------
+Run 26 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 26: FAILED
+---------------------------------
+Run 27 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 27: SUCCESS
+---------------------------------
+Run 28 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 28: FAILED
+---------------------------------
+Run 29 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 29: FAILED
+---------------------------------
+Run 30 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 30: FAILED
+---------------------------------
+Run 31 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 31: SUCCESS
+---------------------------------
+Run 32 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 32: FAILED
+---------------------------------
+Run 33 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 33: SUCCESS
+---------------------------------
+Run 34 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 34: SUCCESS
+---------------------------------
+Run 35 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 35: FAILED
+---------------------------------
+Run 36 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 36: FAILED
+---------------------------------
+Run 37 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 37: FAILED
+---------------------------------
+Run 38 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 38: SUCCESS
+---------------------------------
+Run 39 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 39: FAILED
+---------------------------------
+Run 40 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 40: FAILED
+---------------------------------
+Run 41 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 41: FAILED
+---------------------------------
+Run 42 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 42: FAILED
+---------------------------------
+Run 43 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 43: SUCCESS
+---------------------------------
+Run 44 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 44: FAILED
+---------------------------------
+Run 45 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 45: SUCCESS
+---------------------------------
+Run 46 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 46: FAILED
+---------------------------------
+Run 47 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 47: FAILED
+---------------------------------
+Run 48 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 48: FAILED
+---------------------------------
+Run 49 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 49: FAILED
+---------------------------------
+Run 50 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 50: SUCCESS
+---------------------------------
+Run 51 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 51: FAILED
+---------------------------------
+Run 52 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 52: FAILED
+---------------------------------
+Run 53 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 53: FAILED
+---------------------------------
+Run 54 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 54: FAILED
+---------------------------------
+Run 55 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 55: FAILED
+---------------------------------
+Run 56 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 56: SUCCESS
+---------------------------------
+Run 57 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 57: FAILED
+---------------------------------
+Run 58 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 58: SUCCESS
+---------------------------------
+Run 59 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 59: SUCCESS
+---------------------------------
+Run 60 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 60: SUCCESS
+---------------------------------
+Run 61 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 61: SUCCESS
+---------------------------------
+Run 62 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 62: SUCCESS
+---------------------------------
+Run 63 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 63: FAILED
+---------------------------------
+Run 64 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 64: FAILED
+---------------------------------
+Run 65 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 65: FAILED
+---------------------------------
+Run 66 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 66: FAILED
+---------------------------------
+Run 67 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 67: FAILED
+---------------------------------
+Run 68 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 68: SUCCESS
+---------------------------------
+Run 69 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 69: FAILED
+---------------------------------
+Run 70 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 70: SUCCESS
+---------------------------------
+Run 71 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 71: SUCCESS
+---------------------------------
+Run 72 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 72: FAILED
+---------------------------------
+Run 73 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 73: FAILED
+---------------------------------
+Run 74 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 74: FAILED
+---------------------------------
+Run 75 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 75: FAILED
+---------------------------------
+Run 76 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 76: FAILED
+---------------------------------
+Run 77 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 77: FAILED
+---------------------------------
+Run 78 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 78: FAILED
+---------------------------------
+Run 79 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 79: FAILED
+---------------------------------
+Run 80 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 80: FAILED
+---------------------------------
+Run 81 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 81: FAILED
+---------------------------------
+Run 82 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 82: SUCCESS
+---------------------------------
+Run 83 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 83: FAILED
+---------------------------------
+Run 84 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 84: FAILED
+---------------------------------
+Run 85 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 85: FAILED
+---------------------------------
+Run 86 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 86: FAILED
+---------------------------------
+Run 87 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 87: FAILED
+---------------------------------
+Run 88 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 88: SUCCESS
+---------------------------------
+Run 89 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 89: FAILED
+---------------------------------
+Run 90 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 90: SUCCESS
+---------------------------------
+Run 91 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 91: FAILED
+---------------------------------
+Run 92 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 92: FAILED
+---------------------------------
+Run 93 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 93: FAILED
+---------------------------------
+Run 94 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 94: FAILED
+---------------------------------
+Run 95 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 95: FAILED
+---------------------------------
+Run 96 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 96: FAILED
+---------------------------------
+Run 97 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 97: SUCCESS
+---------------------------------
+Run 98 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 98: SUCCESS
+---------------------------------
+Run 99 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [], offs: [0], vals: {} } }
+test tests::test_cartesian_product ... FAILED
+
+failures:
+
+failures:
+    tests::test_cartesian_product
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 99: FAILED
+---------------------------------
+Run 100 of 100...
+
+running 1 test
+Step 1: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 6], vals: {(1, 1, 2, 1): 2, (1, 1, 2, 2): 2, (1, 2, 2, 1): 1, (1, 2, 2, 2): 1, (1, 3, 2, 1): 1, (1, 3, 2, 2): 1} } }
+Step 2: VecIndexedWSet { layer: Layer { keys: [()], offs: [0, 3], vals: {(1, 1, 2, 3): 2, (1, 2, 2, 3): 1, (1, 3, 2, 3): 1} } }
+test tests::test_cartesian_product ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+-> Run 100: SUCCESS
+---------------------------------
+========== SUMMARY ==========
+Total Runs : 100
+Successes  : 32
+Failures   : 68
+=============================

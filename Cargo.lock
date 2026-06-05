@@ -365,9 +365,9 @@ checksum = "7c02d123df017efcdfbd739ef81735b36c5ba83ec3c59c80a9d7ecc718f92e50"
 
 [[package]]
 name = "arrow-schema"
-version = "58.3.0"
+version = "57.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f633dbfdf39c039ada1bf9e34c694816eb71fbb7dc78f613993b7245e078a1ed"
+checksum = "e4cf0d4a6609679e03002167a61074a21d7b1ad9ea65e462b2c0a97f8a3b2bc6"
 dependencies = [
  "serde",
  "serde_core",
@@ -553,12 +553,6 @@ dependencies = [
  "quote",
  "syn 2.0.117",
 ]
-
-[[package]]
-name = "byteorder"
-version = "1.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
 
 [[package]]
 name = "bytes"
@@ -915,9 +909,9 @@ dependencies = [
 
 [[package]]
 name = "dbsp"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c432c8cd94b8a21900fb79b136a723325ddf8aa5c3a0523d69e84f2daba62278"
+checksum = "b0b21980cf55cfcbe672ccd11db2f499574ccb5554241fab44baf9bc903ca902"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -937,7 +931,6 @@ dependencies = [
  "feldera-buffer-cache",
  "feldera-ir",
  "feldera-macros",
- "feldera-samply",
  "feldera-size-of",
  "feldera-storage",
  "feldera-types",
@@ -948,7 +941,7 @@ dependencies = [
  "impl-trait-for-tuples",
  "indexmap",
  "inventory",
- "itertools",
+ "itertools 0.14.0",
  "libc",
  "memory-stats",
  "metrics",
@@ -963,13 +956,11 @@ dependencies = [
  "ouroboros",
  "paste",
  "petgraph",
- "pin-project-lite",
  "ptr_meta 0.2.0",
  "rand 0.8.6",
  "rand_chacha 0.3.1",
  "rkyv",
  "rmp-serde",
- "roaring",
  "seq-macro",
  "serde",
  "serde_json",
@@ -1191,9 +1182,9 @@ dependencies = [
 
 [[package]]
 name = "feldera-buffer-cache"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11e579b03d6f54251f082b9ebf0395812f074311848e83bda545539fca7c29e4"
+checksum = "09d079bdbe35b799149281e9f29cb52f5c2de39ee7f86a83ace0b3ec1265c9f0"
 dependencies = [
  "crossbeam-utils",
  "enum-map",
@@ -1212,9 +1203,9 @@ dependencies = [
 
 [[package]]
 name = "feldera-ir"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2d499d1e0469f6add2f045370f4f5e7923c4a7437137fa6650f00fb3e19ab591"
+checksum = "0a2ad9e768730ef916bd8a60b20ad23b88fd689cca990a81b3f29a3a2d86c497"
 dependencies = [
  "serde",
  "serde_json",
@@ -1224,37 +1215,14 @@ dependencies = [
 
 [[package]]
 name = "feldera-macros"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d440e5735a527fbffbbd992d827b8cc9a1f46f0f99b6280929ed1d1820b2685a"
+checksum = "d666d1fcef3d617463be5ea3098e810e09eb7d7c303d42d2bfaf9f7ab3cf9845"
 dependencies = [
  "prettyplease",
  "proc-macro2",
  "quote",
  "syn 2.0.117",
-]
-
-[[package]]
-name = "feldera-samply"
-version = "0.305.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d4c8ddbf9ea64bc9e71e40a17d6b55f4d32f3b89afb7931dab15dff521030a6e"
-dependencies = [
- "crossbeam",
- "feldera-size-of",
- "flate2",
- "itertools",
- "libc",
- "mach2",
- "memory-stats",
- "nix 0.29.0",
- "serde",
- "serde_json",
- "serde_json_path_to_error",
- "thiserror 2.0.18",
- "thread-id",
- "tokio",
- "tracing",
 ]
 
 [[package]]
@@ -1273,16 +1241,16 @@ dependencies = [
 
 [[package]]
 name = "feldera-storage"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "61ff6c7974844d92614d26d6f77b8668c1478e8fe41245544d50398279bd92bb"
+checksum = "3b9b874ef8512cb53e52ea590899b3928181cecfd1a62eb3e5d5cd51c875b864"
 dependencies = [
  "anyhow",
  "crossbeam",
  "feldera-size-of",
  "feldera-types",
  "inventory",
- "itertools",
+ "itertools 0.14.0",
  "libc",
  "nix 0.27.1",
  "object_store",
@@ -1298,9 +1266,9 @@ dependencies = [
 
 [[package]]
 name = "feldera-types"
-version = "0.305.0"
+version = "0.287.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bbe442bb15bc050c0bcdb391ebef272adb3baae3393ca2df38fb1f190adb259c"
+checksum = "e52743af6e111a2adabbf4a2a60a2f2010d9a85a5e16200ca14ccd28b1cc1a18"
 dependencies = [
  "actix-web",
  "anyhow",
@@ -1950,6 +1918,15 @@ checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
 
 [[package]]
 name = "itertools"
+version = "0.13.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "413ee7dfc52ee1a4949ceeb7dbc8a33f2d6c088194d9f922fb8318faf1f01186"
+dependencies = [
+ "either",
+]
+
+[[package]]
+name = "itertools"
 version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285"
@@ -2074,12 +2051,6 @@ dependencies = [
  "crc",
  "sha2",
 ]
-
-[[package]]
-name = "mach2"
-version = "0.6.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b"
 
 [[package]]
 name = "md-5"
@@ -2290,40 +2261,34 @@ dependencies = [
 
 [[package]]
 name = "object_store"
-version = "0.12.5"
+version = "0.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fbfbfff40aeccab00ec8a910b57ca8ecf4319b335c542f2edcd19dd25a1e2a00"
+checksum = "3cfccb68961a56facde1163f9319e0d15743352344e7808a11795fb99698dcaf"
 dependencies = [
  "async-trait",
  "base64",
  "bytes",
  "chrono",
- "form_urlencoded",
  "futures",
- "http 1.4.1",
- "http-body-util",
  "httparse",
  "humantime",
  "hyper",
- "itertools",
+ "itertools 0.13.0",
  "md-5",
  "parking_lot",
  "percent-encoding",
  "quick-xml",
- "rand 0.9.4",
+ "rand 0.8.6",
  "reqwest",
  "ring",
  "rustls-pemfile",
  "serde",
  "serde_json",
- "serde_urlencoded",
- "thiserror 2.0.18",
+ "snafu",
  "tokio",
  "tracing",
  "url",
  "walkdir",
- "wasm-bindgen-futures",
- "web-time",
 ]
 
 [[package]]
@@ -2596,9 +2561,9 @@ dependencies = [
 
 [[package]]
 name = "quick-xml"
-version = "0.38.4"
+version = "0.37.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b66c2058c55a409d601666cffe35f04333cf1013010882cec174a7467cd4e21c"
+checksum = "331e97a1af0bf59823e6eadffe373d7b27f485be8748f71471c662c1f269b7fb"
 dependencies = [
  "memchr",
  "serde",
@@ -2931,16 +2896,6 @@ checksum = "72f81bee8c8ef9b577d1681a70ebbc962c232461e397b22c208c43c04b67a155"
 dependencies = [
  "rmp",
  "serde",
-]
-
-[[package]]
-name = "roaring"
-version = "0.11.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8ba9ce64a8f45d7fc86358410bb1a82e8c987504c0d4900e9141d69a9f26c885"
-dependencies = [
- "bytemuck",
- "byteorder",
 ]
 
 [[package]]
@@ -3279,6 +3234,27 @@ name = "smawk"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b7c388c1b5e93756d0c740965c41e8822f866621d41acbdf6336a6a168f8840c"
+
+[[package]]
+name = "snafu"
+version = "0.8.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6e84b3f4eacbf3a1ce05eac6763b4d629d60cbc94d632e4092c54ade71f1e1a2"
+dependencies = [
+ "snafu-derive",
+]
+
+[[package]]
+name = "snafu-derive"
+version = "0.8.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c1c97747dbf44bb1ca44a561ece23508e99cb592e862f22222dcf42f51d1e451"
+dependencies = [
+ "heck 0.5.0",
+ "proc-macro2",
+ "quote",
+ "syn 2.0.117",
+]
 
 [[package]]
 name = "snap"

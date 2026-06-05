@@ -4,4 +4,4 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-dbsp = "0.305.0"
+dbsp = "0.287.0"
